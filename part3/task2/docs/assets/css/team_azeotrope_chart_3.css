@@ -1,0 +1,21 @@
+/* body {
+    font: 10px sans-serif;
+  } */
+  svg{
+    display: block;
+    margin-left: 60px;
+    margin-right: auto;
+    width: 100%;
+  }
+  svg text{
+    fill:grey;
+    font-size:10px;
+  }
+  svg .values text{
+    pointer-events:none;
+    stroke-width: 0.5px;
+  }
+  .groups:hover{
+    cursor:pointer;
+    font-weight:bold;
+  }

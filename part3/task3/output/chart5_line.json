@@ -1,0 +1,122 @@
+{"index": {"_index": "chart5", "_id": "0"}}
+{"country": "AE", "name": "United Arab Emirates", "ip_score": 0.7140000000000001, "miss_spelling": 0.022000000000000002, "random_capitalization": 0.032, "age_prediction": 33.858000000000004}
+{"index": {"_index": "chart5", "_id": "1"}}
+{"country": "AL", "name": "Albania", "ip_score": 5.0, "miss_spelling": 0.021, "random_capitalization": 0.024, "age_prediction": 35.181999999999995}
+{"index": {"_index": "chart5", "_id": "2"}}
+{"country": "AT", "name": "Austria", "ip_score": 0.0, "miss_spelling": 0.025, "random_capitalization": 0.09, "age_prediction": 32.555}
+{"index": {"_index": "chart5", "_id": "3"}}
+{"country": "AU", "name": "Australia", "ip_score": 8.0, "miss_spelling": 0.021, "random_capitalization": 0.027000000000000003, "age_prediction": 34.14}
+{"index": {"_index": "chart5", "_id": "4"}}
+{"country": "BE", "name": "Belgium", "ip_score": 0.0, "miss_spelling": 0.107, "random_capitalization": 0.133, "age_prediction": 29.394000000000002}
+{"index": {"_index": "chart5", "_id": "5"}}
+{"country": "BF", "name": "Burkina Faso", "ip_score": 0.8, "miss_spelling": 0.032, "random_capitalization": 0.268, "age_prediction": 32.384}
+{"index": {"_index": "chart5", "_id": "6"}}
+{"country": "BJ", "name": "Benin", "ip_score": 18.333, "miss_spelling": 0.061, "random_capitalization": 0.076, "age_prediction": 33.260999999999996}
+{"index": {"_index": "chart5", "_id": "7"}}
+{"country": "BN", "name": "Brunei", "ip_score": 0.0, "miss_spelling": 0.004, "random_capitalization": 0.025, "age_prediction": 33.938}
+{"index": {"_index": "chart5", "_id": "8"}}
+{"country": "BR", "name": "Brazil", "ip_score": 3.667, "miss_spelling": 0.025, "random_capitalization": 0.05, "age_prediction": 33.455}
+{"index": {"_index": "chart5", "_id": "9"}}
+{"country": "CA", "name": "Canada", "ip_score": 1.0, "miss_spelling": 0.031, "random_capitalization": 0.135, "age_prediction": 33.52}
+{"index": {"_index": "chart5", "_id": "10"}}
+{"country": "CD", "name": "Congo", "ip_score": 0.0, "miss_spelling": 0.044000000000000004, "random_capitalization": 0.066, "age_prediction": 33.736}
+{"index": {"_index": "chart5", "_id": "11"}}
+{"country": "CH", "name": "Switzerland", "ip_score": 2.0, "miss_spelling": 0.11599999999999999, "random_capitalization": 0.051, "age_prediction": 30.686999999999998}
+{"index": {"_index": "chart5", "_id": "12"}}
+{"country": "CI", "name": "Ivory Coast", "ip_score": 64.0, "miss_spelling": 0.054000000000000006, "random_capitalization": 0.223, "age_prediction": 32.501}
+{"index": {"_index": "chart5", "_id": "13"}}
+{"country": "CL", "name": "Chile", "ip_score": 0.0, "miss_spelling": 0.158, "random_capitalization": 0.95, "age_prediction": 30.135}
+{"index": {"_index": "chart5", "_id": "14"}}
+{"country": "CM", "name": "Cameroon", "ip_score": 0.0, "miss_spelling": 0.016, "random_capitalization": 0.038, "age_prediction": 34.051}
+{"index": {"_index": "chart5", "_id": "15"}}
+{"country": "CN", "name": "China", "ip_score": 2.5, "miss_spelling": 0.038, "random_capitalization": 0.054000000000000006, "age_prediction": 33.919000000000004}
+{"index": {"_index": "chart5", "_id": "16"}}
+{"country": "CO", "name": "Colombia", "ip_score": 0.0, "miss_spelling": 0.027999999999999997, "random_capitalization": 0.038, "age_prediction": 33.754}
+{"index": {"_index": "chart5", "_id": "17"}}
+{"country": "CR", "name": "Costa Rica", "ip_score": 0.0, "miss_spelling": 0.013000000000000001, "random_capitalization": 0.044000000000000004, "age_prediction": 33.268}
+{"index": {"_index": "chart5", "_id": "18"}}
+{"country": "DE", "name": "Germany", "ip_score": 0.0, "miss_spelling": 0.039, "random_capitalization": 0.033, "age_prediction": 33.207}
+{"index": {"_index": "chart5", "_id": "19"}}
+{"country": "DK", "name": "Denmark", "ip_score": 1.0, "miss_spelling": 0.035, "random_capitalization": 0.071, "age_prediction": 33.455}
+{"index": {"_index": "chart5", "_id": "20"}}
+{"country": "EE", "name": "Estonia", "ip_score": 0.0, "miss_spelling": 0.017, "random_capitalization": 0.031, "age_prediction": 34.306}
+{"index": {"_index": "chart5", "_id": "21"}}
+{"country": "EG", "name": "Egypt", "ip_score": 2.0, "miss_spelling": 0.257, "random_capitalization": 0.054000000000000006, "age_prediction": 31.675}
+{"index": {"_index": "chart5", "_id": "22"}}
+{"country": "ES", "name": "Spain", "ip_score": 5.143, "miss_spelling": 0.066, "random_capitalization": 0.038, "age_prediction": 34.409}
+{"index": {"_index": "chart5", "_id": "23"}}
+{"country": "FR", "name": "France", "ip_score": 7.85, "miss_spelling": 0.038, "random_capitalization": 0.067, "age_prediction": 33.14}
+{"index": {"_index": "chart5", "_id": "24"}}
+{"country": "GB", "name": "Ireland", "ip_score": 0.0, "miss_spelling": 0.175, "random_capitalization": 0.036000000000000004, "age_prediction": 32.42}
+{"index": {"_index": "chart5", "_id": "25"}}
+{"country": "GB", "name": "United Kingdom", "ip_score": 4.648, "miss_spelling": 0.036000000000000004, "random_capitalization": 0.145, "age_prediction": 32.854}
+{"index": {"_index": "chart5", "_id": "26"}}
+{"country": "GH", "name": "Ghana", "ip_score": 42.667, "miss_spelling": 0.06, "random_capitalization": 0.022000000000000002, "age_prediction": 34.041}
+{"index": {"_index": "chart5", "_id": "27"}}
+{"country": "GQ", "name": "Guinea", "ip_score": 0.0, "miss_spelling": 0.036000000000000004, "random_capitalization": 0.12, "age_prediction": 33.726}
+{"index": {"_index": "chart5", "_id": "28"}}
+{"country": "HK", "name": "Hong Kong", "ip_score": 0.0, "miss_spelling": 0.085, "random_capitalization": 0.065, "age_prediction": 33.048}
+{"index": {"_index": "chart5", "_id": "29"}}
+{"country": "IL", "name": "Israel", "ip_score": 1.212, "miss_spelling": 0.028999999999999998, "random_capitalization": 0.192, "age_prediction": 32.949}
+{"index": {"_index": "chart5", "_id": "30"}}
+{"country": "IN", "name": "India", "ip_score": 3.625, "miss_spelling": 0.035, "random_capitalization": 0.562, "age_prediction": 31.618000000000002}
+{"index": {"_index": "chart5", "_id": "31"}}
+{"country": "IR", "name": "Iran", "ip_score": 13.0, "miss_spelling": 0.032, "random_capitalization": 0.033, "age_prediction": 33.31}
+{"index": {"_index": "chart5", "_id": "32"}}
+{"country": "IT", "name": "None", "ip_score": 4.0, "miss_spelling": 0.039, "random_capitalization": 0.138, "age_prediction": 32.904}
+{"index": {"_index": "chart5", "_id": "33"}}
+{"country": "JP", "name": "Japan", "ip_score": 4.625, "miss_spelling": 0.039, "random_capitalization": 0.068, "age_prediction": 32.568000000000005}
+{"index": {"_index": "chart5", "_id": "34"}}
+{"country": "KE", "name": "Kenya", "ip_score": 4.167, "miss_spelling": 0.038, "random_capitalization": 0.294, "age_prediction": 32.282}
+{"index": {"_index": "chart5", "_id": "35"}}
+{"country": "KR", "name": "South Korea", "ip_score": 7.832999999999999, "miss_spelling": 0.026000000000000002, "random_capitalization": 0.35700000000000004, "age_prediction": 32.589}
+{"index": {"_index": "chart5", "_id": "36"}}
+{"country": "LB", "name": "Lebanon", "ip_score": 30.0, "miss_spelling": 0.035, "random_capitalization": 0.052000000000000005, "age_prediction": 33.834}
+{"index": {"_index": "chart5", "_id": "37"}}
+{"country": "LK", "name": "Sri Lanka", "ip_score": 2.0, "miss_spelling": 0.027000000000000003, "random_capitalization": 0.057999999999999996, "age_prediction": 33.203}
+{"index": {"_index": "chart5", "_id": "38"}}
+{"country": "MA", "name": "Morocco", "ip_score": 0.0, "miss_spelling": 0.034, "random_capitalization": 0.121, "age_prediction": 33.076}
+{"index": {"_index": "chart5", "_id": "39"}}
+{"country": "MX", "name": "Mexico", "ip_score": 0.0, "miss_spelling": 0.03, "random_capitalization": 0.051, "age_prediction": 33.164}
+{"index": {"_index": "chart5", "_id": "40"}}
+{"country": "MX", "name": "Portugal", "ip_score": 0.0, "miss_spelling": 0.04, "random_capitalization": 0.057, "age_prediction": 34.633}
+{"index": {"_index": "chart5", "_id": "41"}}
+{"country": "MX", "name": "Togo", "ip_score": 0.0, "miss_spelling": 0.026000000000000002, "random_capitalization": 0.054000000000000006, "age_prediction": 32.93}
+{"index": {"_index": "chart5", "_id": "42"}}
+{"country": "MY", "name": "Malaysia", "ip_score": 4.0, "miss_spelling": 0.047, "random_capitalization": 0.027000000000000003, "age_prediction": 32.051}
+{"index": {"_index": "chart5", "_id": "43"}}
+{"country": NaN, "name": "Namibia", "ip_score": 0.0, "miss_spelling": 0.018000000000000002, "random_capitalization": 0.048, "age_prediction": 33.847}
+{"index": {"_index": "chart5", "_id": "44"}}
+{"country": "NG", "name": "Nigeria", "ip_score": 17.184, "miss_spelling": 0.046, "random_capitalization": 0.242, "age_prediction": 32.631}
+{"index": {"_index": "chart5", "_id": "45"}}
+{"country": "NL", "name": "Netherlands", "ip_score": 7.4, "miss_spelling": 0.035, "random_capitalization": 0.215, "age_prediction": 31.211}
+{"index": {"_index": "chart5", "_id": "46"}}
+{"country": "NO", "name": "Norway", "ip_score": 0.0, "miss_spelling": 0.042, "random_capitalization": 0.076, "age_prediction": 33.686}
+{"index": {"_index": "chart5", "_id": "47"}}
+{"country": "NZ", "name": "New Zealand", "ip_score": 3.0, "miss_spelling": 0.054000000000000006, "random_capitalization": 0.8, "age_prediction": 30.298000000000002}
+{"index": {"_index": "chart5", "_id": "48"}}
+{"country": "PK", "name": "Pakistan", "ip_score": 0.0, "miss_spelling": 0.006999999999999999, "random_capitalization": 0.068, "age_prediction": 34.321}
+{"index": {"_index": "chart5", "_id": "49"}}
+{"country": "PL", "name": "Poland", "ip_score": 5.5, "miss_spelling": 0.017, "random_capitalization": 0.065, "age_prediction": 32.931999999999995}
+{"index": {"_index": "chart5", "_id": "50"}}
+{"country": "RS", "name": "Serbia", "ip_score": 0.0, "miss_spelling": 0.06, "random_capitalization": 0.9470000000000001, "age_prediction": 29.105999999999998}
+{"index": {"_index": "chart5", "_id": "51"}}
+{"country": "RU", "name": "Russia", "ip_score": 2.25, "miss_spelling": 0.047, "random_capitalization": 0.28800000000000003, "age_prediction": 32.424}
+{"index": {"_index": "chart5", "_id": "52"}}
+{"country": "SE", "name": "Sweden", "ip_score": 0.0, "miss_spelling": 0.034, "random_capitalization": 0.134, "age_prediction": 33.661}
+{"index": {"_index": "chart5", "_id": "53"}}
+{"country": "SN", "name": "Senegal", "ip_score": 2.1430000000000002, "miss_spelling": 0.03, "random_capitalization": 0.08, "age_prediction": 33.491}
+{"index": {"_index": "chart5", "_id": "54"}}
+{"country": "SY", "name": "Syria", "ip_score": 0.0, "miss_spelling": 0.021, "random_capitalization": 0.023, "age_prediction": 34.446999999999996}
+{"index": {"_index": "chart5", "_id": "55"}}
+{"country": "TR", "name": "Turkey", "ip_score": 0.0, "miss_spelling": 0.033, "random_capitalization": 0.06, "age_prediction": 33.904}
+{"index": {"_index": "chart5", "_id": "56"}}
+{"country": "UA", "name": "Ukraine", "ip_score": 4.0, "miss_spelling": 0.048, "random_capitalization": 0.113, "age_prediction": 31.644000000000002}
+{"index": {"_index": "chart5", "_id": "57"}}
+{"country": "US", "name": "Italy", "ip_score": 16.0, "miss_spelling": 0.031, "random_capitalization": 0.039, "age_prediction": 32.915}
+{"index": {"_index": "chart5", "_id": "58"}}
+{"country": "US", "name": "United States", "ip_score": 6.37, "miss_spelling": 0.054000000000000006, "random_capitalization": 0.126, "age_prediction": 32.775}
+{"index": {"_index": "chart5", "_id": "59"}}
+{"country": "VN", "name": "Vietnam", "ip_score": 0.0, "miss_spelling": 0.159, "random_capitalization": 0.033, "age_prediction": 32.809}
+{"index": {"_index": "chart5", "_id": "60"}}
+{"country": "ZA", "name": "South Africa", "ip_score": 3.786, "miss_spelling": 0.031, "random_capitalization": 0.065, "age_prediction": 33.784}

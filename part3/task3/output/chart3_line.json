@@ -1,0 +1,284 @@
+{"index": {"_index": "chart3", "_id": "0"}}
+{"type": ["credential_phishing", "Australia", "1"]}
+{"index": {"_index": "chart3", "_id": "1"}}
+{"type": ["credential_phishing", "Benin", "2"]}
+{"index": {"_index": "chart3", "_id": "2"}}
+{"type": ["credential_phishing", "Brazil", "2"]}
+{"index": {"_index": "chart3", "_id": "3"}}
+{"type": ["credential_phishing", "Brunei", "1"]}
+{"index": {"_index": "chart3", "_id": "4"}}
+{"type": ["credential_phishing", "Burkina Faso", "24"]}
+{"index": {"_index": "chart3", "_id": "5"}}
+{"type": ["credential_phishing", "Canada", "1"]}
+{"index": {"_index": "chart3", "_id": "6"}}
+{"type": ["credential_phishing", "China", "4"]}
+{"index": {"_index": "chart3", "_id": "7"}}
+{"type": ["credential_phishing", "Costa Rica", "1"]}
+{"index": {"_index": "chart3", "_id": "8"}}
+{"type": ["credential_phishing", "Denmark", "1"]}
+{"index": {"_index": "chart3", "_id": "9"}}
+{"type": ["credential_phishing", "Estonia", "2"]}
+{"index": {"_index": "chart3", "_id": "10"}}
+{"type": ["credential_phishing", "France", "7"]}
+{"index": {"_index": "chart3", "_id": "11"}}
+{"type": ["credential_phishing", "Germany", "7"]}
+{"index": {"_index": "chart3", "_id": "12"}}
+{"type": ["credential_phishing", "Ghana", "1"]}
+{"index": {"_index": "chart3", "_id": "13"}}
+{"type": ["credential_phishing", "India", "2"]}
+{"index": {"_index": "chart3", "_id": "14"}}
+{"type": ["credential_phishing", "Israel", "12"]}
+{"index": {"_index": "chart3", "_id": "15"}}
+{"type": ["credential_phishing", "Italy", "2"]}
+{"index": {"_index": "chart3", "_id": "16"}}
+{"type": ["credential_phishing", "Ivory Coast", "9"]}
+{"index": {"_index": "chart3", "_id": "17"}}
+{"type": ["credential_phishing", "Japan", "4"]}
+{"index": {"_index": "chart3", "_id": "18"}}
+{"type": ["credential_phishing", "Kenya", "3"]}
+{"index": {"_index": "chart3", "_id": "19"}}
+{"type": ["credential_phishing", "Lebanon", "2"]}
+{"index": {"_index": "chart3", "_id": "20"}}
+{"type": ["credential_phishing", "Mexico", "4"]}
+{"index": {"_index": "chart3", "_id": "21"}}
+{"type": ["credential_phishing", "Morocco", "7"]}
+{"index": {"_index": "chart3", "_id": "22"}}
+{"type": ["credential_phishing", "Netherlands", "2"]}
+{"index": {"_index": "chart3", "_id": "23"}}
+{"type": ["credential_phishing", "Nigeria", "17"]}
+{"index": {"_index": "chart3", "_id": "24"}}
+{"type": ["credential_phishing", "None", "4"]}
+{"index": {"_index": "chart3", "_id": "25"}}
+{"type": ["credential_phishing", "Poland", "1"]}
+{"index": {"_index": "chart3", "_id": "26"}}
+{"type": ["credential_phishing", "Portugal", "1"]}
+{"index": {"_index": "chart3", "_id": "27"}}
+{"type": ["credential_phishing", "Russia", "6"]}
+{"index": {"_index": "chart3", "_id": "28"}}
+{"type": ["credential_phishing", "Senegal", "11"]}
+{"index": {"_index": "chart3", "_id": "29"}}
+{"type": ["credential_phishing", "South Africa", "2"]}
+{"index": {"_index": "chart3", "_id": "30"}}
+{"type": ["credential_phishing", "South Korea", "6"]}
+{"index": {"_index": "chart3", "_id": "31"}}
+{"type": ["credential_phishing", "Togo", "1"]}
+{"index": {"_index": "chart3", "_id": "32"}}
+{"type": ["credential_phishing", "Turkey", "2"]}
+{"index": {"_index": "chart3", "_id": "33"}}
+{"type": ["credential_phishing", "United Arab Emirates", "6"]}
+{"index": {"_index": "chart3", "_id": "34"}}
+{"type": ["credential_phishing", "United Kingdom", "40"]}
+{"index": {"_index": "chart3", "_id": "35"}}
+{"type": ["credential_phishing", "United States", "147"]}
+{"index": {"_index": "chart3", "_id": "36"}}
+{"type": ["malware", "Australia", "2"]}
+{"index": {"_index": "chart3", "_id": "37"}}
+{"type": ["malware", "Benin", "5"]}
+{"index": {"_index": "chart3", "_id": "38"}}
+{"type": ["malware", "Burkina Faso", "7"]}
+{"index": {"_index": "chart3", "_id": "39"}}
+{"type": ["malware", "China", "2"]}
+{"index": {"_index": "chart3", "_id": "40"}}
+{"type": ["malware", "Colombia", "1"]}
+{"index": {"_index": "chart3", "_id": "41"}}
+{"type": ["malware", "Denmark", "4"]}
+{"index": {"_index": "chart3", "_id": "42"}}
+{"type": ["malware", "France", "4"]}
+{"index": {"_index": "chart3", "_id": "43"}}
+{"type": ["malware", "Germany", "1"]}
+{"index": {"_index": "chart3", "_id": "44"}}
+{"type": ["malware", "Ghana", "2"]}
+{"index": {"_index": "chart3", "_id": "45"}}
+{"type": ["malware", "Iran", "1"]}
+{"index": {"_index": "chart3", "_id": "46"}}
+{"type": ["malware", "Ireland", "1"]}
+{"index": {"_index": "chart3", "_id": "47"}}
+{"type": ["malware", "Israel", "8"]}
+{"index": {"_index": "chart3", "_id": "48"}}
+{"type": ["malware", "Italy", "1"]}
+{"index": {"_index": "chart3", "_id": "49"}}
+{"type": ["malware", "Ivory Coast", "4"]}
+{"index": {"_index": "chart3", "_id": "50"}}
+{"type": ["malware", "Japan", "1"]}
+{"index": {"_index": "chart3", "_id": "51"}}
+{"type": ["malware", "Kenya", "2"]}
+{"index": {"_index": "chart3", "_id": "52"}}
+{"type": ["malware", "Lebanon", "2"]}
+{"index": {"_index": "chart3", "_id": "53"}}
+{"type": ["malware", "Morocco", "1"]}
+{"index": {"_index": "chart3", "_id": "54"}}
+{"type": ["malware", "Namibia", "1"]}
+{"index": {"_index": "chart3", "_id": "55"}}
+{"type": ["malware", "Netherlands", "2"]}
+{"index": {"_index": "chart3", "_id": "56"}}
+{"type": ["malware", "New Zealand", "1"]}
+{"index": {"_index": "chart3", "_id": "57"}}
+{"type": ["malware", "Nigeria", "15"]}
+{"index": {"_index": "chart3", "_id": "58"}}
+{"type": ["malware", "None", "2"]}
+{"index": {"_index": "chart3", "_id": "59"}}
+{"type": ["malware", "Norway", "1"]}
+{"index": {"_index": "chart3", "_id": "60"}}
+{"type": ["malware", "Poland", "1"]}
+{"index": {"_index": "chart3", "_id": "61"}}
+{"type": ["malware", "Russia", "8"]}
+{"index": {"_index": "chart3", "_id": "62"}}
+{"type": ["malware", "Senegal", "4"]}
+{"index": {"_index": "chart3", "_id": "63"}}
+{"type": ["malware", "South Africa", "4"]}
+{"index": {"_index": "chart3", "_id": "64"}}
+{"type": ["malware", "Spain", "2"]}
+{"index": {"_index": "chart3", "_id": "65"}}
+{"type": ["malware", "Sri Lanka", "1"]}
+{"index": {"_index": "chart3", "_id": "66"}}
+{"type": ["malware", "Sweden", "3"]}
+{"index": {"_index": "chart3", "_id": "67"}}
+{"type": ["malware", "Switzerland", "1"]}
+{"index": {"_index": "chart3", "_id": "68"}}
+{"type": ["malware", "Turkey", "3"]}
+{"index": {"_index": "chart3", "_id": "69"}}
+{"type": ["malware", "United Arab Emirates", "1"]}
+{"index": {"_index": "chart3", "_id": "70"}}
+{"type": ["malware", "United Kingdom", "35"]}
+{"index": {"_index": "chart3", "_id": "71"}}
+{"type": ["malware", "United States", "129"]}
+{"index": {"_index": "chart3", "_id": "72"}}
+{"type": ["reconnaissance", "Albania", "2"]}
+{"index": {"_index": "chart3", "_id": "73"}}
+{"type": ["reconnaissance", "Australia", "1"]}
+{"index": {"_index": "chart3", "_id": "74"}}
+{"type": ["reconnaissance", "Austria", "1"]}
+{"index": {"_index": "chart3", "_id": "75"}}
+{"type": ["reconnaissance", "Benin", "4"]}
+{"index": {"_index": "chart3", "_id": "76"}}
+{"type": ["reconnaissance", "Brazil", "1"]}
+{"index": {"_index": "chart3", "_id": "77"}}
+{"type": ["reconnaissance", "Burkina Faso", "1"]}
+{"index": {"_index": "chart3", "_id": "78"}}
+{"type": ["reconnaissance", "Cameroon", "1"]}
+{"index": {"_index": "chart3", "_id": "79"}}
+{"type": ["reconnaissance", "China", "2"]}
+{"index": {"_index": "chart3", "_id": "80"}}
+{"type": ["reconnaissance", "Congo", "1"]}
+{"index": {"_index": "chart3", "_id": "81"}}
+{"type": ["reconnaissance", "France", "6"]}
+{"index": {"_index": "chart3", "_id": "82"}}
+{"type": ["reconnaissance", "Germany", "1"]}
+{"index": {"_index": "chart3", "_id": "83"}}
+{"type": ["reconnaissance", "Guinea", "1"]}
+{"index": {"_index": "chart3", "_id": "84"}}
+{"type": ["reconnaissance", "Hong Kong", "1"]}
+{"index": {"_index": "chart3", "_id": "85"}}
+{"type": ["reconnaissance", "India", "2"]}
+{"index": {"_index": "chart3", "_id": "86"}}
+{"type": ["reconnaissance", "Iran", "1"]}
+{"index": {"_index": "chart3", "_id": "87"}}
+{"type": ["reconnaissance", "Israel", "8"]}
+{"index": {"_index": "chart3", "_id": "88"}}
+{"type": ["reconnaissance", "Ivory Coast", "8"]}
+{"index": {"_index": "chart3", "_id": "89"}}
+{"type": ["reconnaissance", "Japan", "2"]}
+{"index": {"_index": "chart3", "_id": "90"}}
+{"type": ["reconnaissance", "Kenya", "1"]}
+{"index": {"_index": "chart3", "_id": "91"}}
+{"type": ["reconnaissance", "Lebanon", "2"]}
+{"index": {"_index": "chart3", "_id": "92"}}
+{"type": ["reconnaissance", "Malaysia", "1"]}
+{"index": {"_index": "chart3", "_id": "93"}}
+{"type": ["reconnaissance", "Mexico", "3"]}
+{"index": {"_index": "chart3", "_id": "94"}}
+{"type": ["reconnaissance", "Morocco", "3"]}
+{"index": {"_index": "chart3", "_id": "95"}}
+{"type": ["reconnaissance", "Namibia", "3"]}
+{"index": {"_index": "chart3", "_id": "96"}}
+{"type": ["reconnaissance", "Nigeria", "8"]}
+{"index": {"_index": "chart3", "_id": "97"}}
+{"type": ["reconnaissance", "None", "2"]}
+{"index": {"_index": "chart3", "_id": "98"}}
+{"type": ["reconnaissance", "Norway", "2"]}
+{"index": {"_index": "chart3", "_id": "99"}}
+{"type": ["reconnaissance", "Pakistan", "1"]}
+{"index": {"_index": "chart3", "_id": "100"}}
+{"type": ["reconnaissance", "Russia", "2"]}
+{"index": {"_index": "chart3", "_id": "101"}}
+{"type": ["reconnaissance", "Senegal", "18"]}
+{"index": {"_index": "chart3", "_id": "102"}}
+{"type": ["reconnaissance", "Serbia", "1"]}
+{"index": {"_index": "chart3", "_id": "103"}}
+{"type": ["reconnaissance", "South Africa", "2"]}
+{"index": {"_index": "chart3", "_id": "104"}}
+{"type": ["reconnaissance", "Spain", "2"]}
+{"index": {"_index": "chart3", "_id": "105"}}
+{"type": ["reconnaissance", "Sweden", "2"]}
+{"index": {"_index": "chart3", "_id": "106"}}
+{"type": ["reconnaissance", "Syria", "1"]}
+{"index": {"_index": "chart3", "_id": "107"}}
+{"type": ["reconnaissance", "Ukraine", "4"]}
+{"index": {"_index": "chart3", "_id": "108"}}
+{"type": ["reconnaissance", "United Arab Emirates", "4"]}
+{"index": {"_index": "chart3", "_id": "109"}}
+{"type": ["reconnaissance", "United Kingdom", "36"]}
+{"index": {"_index": "chart3", "_id": "110"}}
+{"type": ["reconnaissance", "United States", "112"]}
+{"index": {"_index": "chart3", "_id": "111"}}
+{"type": ["reconnaissance", "Vietnam", "1"]}
+{"index": {"_index": "chart3", "_id": "112"}}
+{"type": ["social_engineering", "Belgium", "2"]}
+{"index": {"_index": "chart3", "_id": "113"}}
+{"type": ["social_engineering", "Benin", "4"]}
+{"index": {"_index": "chart3", "_id": "114"}}
+{"type": ["social_engineering", "Burkina Faso", "8"]}
+{"index": {"_index": "chart3", "_id": "115"}}
+{"type": ["social_engineering", "Chile", "1"]}
+{"index": {"_index": "chart3", "_id": "116"}}
+{"type": ["social_engineering", "Denmark", "2"]}
+{"index": {"_index": "chart3", "_id": "117"}}
+{"type": ["social_engineering", "Egypt", "1"]}
+{"index": {"_index": "chart3", "_id": "118"}}
+{"type": ["social_engineering", "France", "3"]}
+{"index": {"_index": "chart3", "_id": "119"}}
+{"type": ["social_engineering", "Germany", "1"]}
+{"index": {"_index": "chart3", "_id": "120"}}
+{"type": ["social_engineering", "Hong Kong", "1"]}
+{"index": {"_index": "chart3", "_id": "121"}}
+{"type": ["social_engineering", "India", "4"]}
+{"index": {"_index": "chart3", "_id": "122"}}
+{"type": ["social_engineering", "Iran", "1"]}
+{"index": {"_index": "chart3", "_id": "123"}}
+{"type": ["social_engineering", "Israel", "5"]}
+{"index": {"_index": "chart3", "_id": "124"}}
+{"type": ["social_engineering", "Ivory Coast", "4"]}
+{"index": {"_index": "chart3", "_id": "125"}}
+{"type": ["social_engineering", "Japan", "1"]}
+{"index": {"_index": "chart3", "_id": "126"}}
+{"type": ["social_engineering", "Malaysia", "1"]}
+{"index": {"_index": "chart3", "_id": "127"}}
+{"type": ["social_engineering", "Morocco", "1"]}
+{"index": {"_index": "chart3", "_id": "128"}}
+{"type": ["social_engineering", "Namibia", "1"]}
+{"index": {"_index": "chart3", "_id": "129"}}
+{"type": ["social_engineering", "Netherlands", "1"]}
+{"index": {"_index": "chart3", "_id": "130"}}
+{"type": ["social_engineering", "New Zealand", "3"]}
+{"index": {"_index": "chart3", "_id": "131"}}
+{"type": ["social_engineering", "Nigeria", "9"]}
+{"index": {"_index": "chart3", "_id": "132"}}
+{"type": ["social_engineering", "None", "2"]}
+{"index": {"_index": "chart3", "_id": "133"}}
+{"type": ["social_engineering", "Russia", "4"]}
+{"index": {"_index": "chart3", "_id": "134"}}
+{"type": ["social_engineering", "Senegal", "9"]}
+{"index": {"_index": "chart3", "_id": "135"}}
+{"type": ["social_engineering", "Serbia", "1"]}
+{"index": {"_index": "chart3", "_id": "136"}}
+{"type": ["social_engineering", "South Africa", "6"]}
+{"index": {"_index": "chart3", "_id": "137"}}
+{"type": ["social_engineering", "South Korea", "6"]}
+{"index": {"_index": "chart3", "_id": "138"}}
+{"type": ["social_engineering", "Spain", "3"]}
+{"index": {"_index": "chart3", "_id": "139"}}
+{"type": ["social_engineering", "United Arab Emirates", "3"]}
+{"index": {"_index": "chart3", "_id": "140"}}
+{"type": ["social_engineering", "United Kingdom", "14"]}
+{"index": {"_index": "chart3", "_id": "141"}}
+{"type": ["social_engineering", "United States", "111"]}

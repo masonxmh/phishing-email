@@ -1,0 +1,120 @@
+{"index": {"_index": "chart1", "_id": "0"}}
+{"date": "2002-10-31", "name": "sum", "value": 4}
+{"index": {"_index": "chart1", "_id": "1"}}
+{"date": "2002-11-30", "name": "sum", "value": 32}
+{"index": {"_index": "chart1", "_id": "2"}}
+{"date": "2002-12-31", "name": "sum", "value": 19}
+{"index": {"_index": "chart1", "_id": "3"}}
+{"date": "2003-01-31", "name": "sum", "value": 37}
+{"index": {"_index": "chart1", "_id": "4"}}
+{"date": "2003-02-28", "name": "sum", "value": 44}
+{"index": {"_index": "chart1", "_id": "5"}}
+{"date": "2003-03-31", "name": "sum", "value": 32}
+{"index": {"_index": "chart1", "_id": "6"}}
+{"date": "2003-04-30", "name": "sum", "value": 27}
+{"index": {"_index": "chart1", "_id": "7"}}
+{"date": "2003-05-31", "name": "sum", "value": 50}
+{"index": {"_index": "chart1", "_id": "8"}}
+{"date": "2003-06-30", "name": "sum", "value": 51}
+{"index": {"_index": "chart1", "_id": "9"}}
+{"date": "2003-07-31", "name": "sum", "value": 44}
+{"index": {"_index": "chart1", "_id": "10"}}
+{"date": "2003-08-31", "name": "sum", "value": 52}
+{"index": {"_index": "chart1", "_id": "11"}}
+{"date": "2003-09-30", "name": "sum", "value": 45}
+{"index": {"_index": "chart1", "_id": "12"}}
+{"date": "2003-10-31", "name": "sum", "value": 89}
+{"index": {"_index": "chart1", "_id": "13"}}
+{"date": "2003-11-30", "name": "sum", "value": 55}
+{"index": {"_index": "chart1", "_id": "14"}}
+{"date": "2003-12-31", "name": "sum", "value": 33}
+{"index": {"_index": "chart1", "_id": "15"}}
+{"date": "2004-01-31", "name": "sum", "value": 68}
+{"index": {"_index": "chart1", "_id": "16"}}
+{"date": "2004-02-29", "name": "sum", "value": 47}
+{"index": {"_index": "chart1", "_id": "17"}}
+{"date": "2004-03-31", "name": "sum", "value": 48}
+{"index": {"_index": "chart1", "_id": "18"}}
+{"date": "2004-04-30", "name": "sum", "value": 28}
+{"index": {"_index": "chart1", "_id": "19"}}
+{"date": "2004-05-31", "name": "sum", "value": 69}
+{"index": {"_index": "chart1", "_id": "20"}}
+{"date": "2004-06-30", "name": "sum", "value": 83}
+{"index": {"_index": "chart1", "_id": "21"}}
+{"date": "2004-07-31", "name": "sum", "value": 72}
+{"index": {"_index": "chart1", "_id": "22"}}
+{"date": "2004-08-31", "name": "sum", "value": 70}
+{"index": {"_index": "chart1", "_id": "23"}}
+{"date": "2004-09-30", "name": "sum", "value": 72}
+{"index": {"_index": "chart1", "_id": "24"}}
+{"date": "2004-10-31", "name": "sum", "value": 39}
+{"index": {"_index": "chart1", "_id": "25"}}
+{"date": "2004-11-30", "name": "sum", "value": 81}
+{"index": {"_index": "chart1", "_id": "26"}}
+{"date": "2004-12-31", "name": "sum", "value": 50}
+{"index": {"_index": "chart1", "_id": "27"}}
+{"date": "2005-01-31", "name": "sum", "value": 53}
+{"index": {"_index": "chart1", "_id": "28"}}
+{"date": "2005-02-28", "name": "sum", "value": 74}
+{"index": {"_index": "chart1", "_id": "29"}}
+{"date": "2005-03-31", "name": "sum", "value": 79}
+{"index": {"_index": "chart1", "_id": "30"}}
+{"date": "2005-04-30", "name": "sum", "value": 49}
+{"index": {"_index": "chart1", "_id": "31"}}
+{"date": "2005-05-31", "name": "sum", "value": 68}
+{"index": {"_index": "chart1", "_id": "32"}}
+{"date": "2005-06-30", "name": "sum", "value": 49}
+{"index": {"_index": "chart1", "_id": "33"}}
+{"date": "2005-07-31", "name": "sum", "value": 55}
+{"index": {"_index": "chart1", "_id": "34"}}
+{"date": "2005-08-31", "name": "sum", "value": 42}
+{"index": {"_index": "chart1", "_id": "35"}}
+{"date": "2005-09-30", "name": "sum", "value": 57}
+{"index": {"_index": "chart1", "_id": "36"}}
+{"date": "2005-10-31", "name": "sum", "value": 48}
+{"index": {"_index": "chart1", "_id": "37"}}
+{"date": "2005-11-30", "name": "sum", "value": 79}
+{"index": {"_index": "chart1", "_id": "38"}}
+{"date": "2005-12-31", "name": "sum", "value": 47}
+{"index": {"_index": "chart1", "_id": "39"}}
+{"date": "2006-01-31", "name": "sum", "value": 86}
+{"index": {"_index": "chart1", "_id": "40"}}
+{"date": "2006-02-28", "name": "sum", "value": 132}
+{"index": {"_index": "chart1", "_id": "41"}}
+{"date": "2006-03-31", "name": "sum", "value": 123}
+{"index": {"_index": "chart1", "_id": "42"}}
+{"date": "2006-04-30", "name": "sum", "value": 95}
+{"index": {"_index": "chart1", "_id": "43"}}
+{"date": "2006-05-31", "name": "sum", "value": 126}
+{"index": {"_index": "chart1", "_id": "44"}}
+{"date": "2006-06-30", "name": "sum", "value": 155}
+{"index": {"_index": "chart1", "_id": "45"}}
+{"date": "2006-07-31", "name": "sum", "value": 118}
+{"index": {"_index": "chart1", "_id": "46"}}
+{"date": "2006-08-31", "name": "sum", "value": 83}
+{"index": {"_index": "chart1", "_id": "47"}}
+{"date": "2006-09-30", "name": "sum", "value": 120}
+{"index": {"_index": "chart1", "_id": "48"}}
+{"date": "2006-10-31", "name": "sum", "value": 114}
+{"index": {"_index": "chart1", "_id": "49"}}
+{"date": "2006-11-30", "name": "sum", "value": 100}
+{"index": {"_index": "chart1", "_id": "50"}}
+{"date": "2006-12-31", "name": "sum", "value": 86}
+{"index": {"_index": "chart1", "_id": "51"}}
+{"date": "2007-01-31", "name": "sum", "value": 81}
+{"index": {"_index": "chart1", "_id": "52"}}
+{"date": "2007-02-28", "name": "sum", "value": 44}
+{"index": {"_index": "chart1", "_id": "53"}}
+{"date": "2007-03-31", "name": "sum", "value": 84}
+{"index": {"_index": "chart1", "_id": "54"}}
+{"date": "2007-04-30", "name": "sum", "value": 68}
+{"index": {"_index": "chart1", "_id": "55"}}
+{"date": "2007-05-31", "name": "sum", "value": 47}
+{"index": {"_index": "chart1", "_id": "56"}}
+{"date": "2007-06-30", "name": "sum", "value": 76}
+{"index": {"_index": "chart1", "_id": "57"}}
+{"date": "2007-07-31", "name": "sum", "value": 77}
+{"index": {"_index": "chart1", "_id": "58"}}
+{"date": "2007-08-31", "name": "sum", "value": 75}
+{"index": {"_index": "chart1", "_id": "59"}}
+{"date": "2007-09-30", "name": "sum", "value": 22}
